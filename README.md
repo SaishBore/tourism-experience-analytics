@@ -2,7 +2,7 @@
 
 Predicts attraction ratings and visit mode, recommends attractions, and shows insights in a Streamlit app.
 
-**Author:** Saish Bhalchandra Bore
+**Author:** Saish Bhalchandra Bore [LinkedIn](https://www.linkedin.com/in/saish-bore-59068926b)
 
 ## Run the app
 
